@@ -4,4 +4,4 @@ AAPL: 180
 TSLA: 250
 GOOGL: 140
 MSFT: 420
-Total Portfolio Value: 0
+Total Portfolio Value: 360

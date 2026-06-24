@@ -29,10 +29,14 @@ for i in range(num_stocks):
     if stock_name in stock_prices:
         investment = stock_prices[stock_name] * quantity
         total_investment += investment
-        break
     else:
         print("Stock not found in the available stocks.")
-        
+        add_stock = input("Do you want to add this stock to the available stocks? (yes/no): ").lower()
+        if add_stock == "yes":
+            stock_price = float(input("Enter stock price: "))
+            stock_prices[stock_name] = stock_price
+            investment = stock_prices[stock_name] * quantity
+            total_investment += investment
 
 print("Total Portfolio Value:", total_investment)
 
