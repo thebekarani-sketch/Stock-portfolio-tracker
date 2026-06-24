@@ -17,3 +17,17 @@ while choice == "yes":
     stock_prices[stock_name] = stock_price
 
     choice = input("Add another stock? (yes/no): ").lower()
+
+total_investment = 0
+
+num_stocks = int(input("How many stocks do you own? "))
+
+for i in range(num_stocks):
+    stock_name = input("Enter stock name: ").upper()
+    quantity = int(input("Enter quantity: "))
+
+    if stock_name in stock_prices:
+        investment = stock_prices[stock_name] * quantity
+        total_investment += investment
+
+print("Total Portfolio Value:", total_investment)
