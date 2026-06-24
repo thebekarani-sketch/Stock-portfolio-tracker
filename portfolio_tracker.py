@@ -29,5 +29,17 @@ for i in range(num_stocks):
     if stock_name in stock_prices:
         investment = stock_prices[stock_name] * quantity
         total_investment += investment
+        break
+    else:
+        print("Stock not found in the available stocks.")
+        
 
 print("Total Portfolio Value:", total_investment)
+
+file=open("portfolio.txt", "w")
+file.write("STOCK PORTFOLIO TRACKER\n")
+file.write("Available Stocks:\n")
+for stock, price in stock_prices.items():   
+    file.write(f"{stock}: {price}\n")   
+file.write(f"Total Portfolio Value: {total_investment}\n")
+file.close()
